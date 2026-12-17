@@ -1,0 +1,310 @@
+{
+  "seed": 42,
+  "val_ratio": 0.2,
+  "hamming_threshold": 4,
+  "raw_counts": {
+    "train_folder": 2336,
+    "test_folder": 236,
+    "corrupted": 0
+  },
+  "removed_train_test_leaks": [
+    {
+      "path": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Blueberry leaf/blueberry-leaves-normal-above-and-iron-deficient-below-bgahf8.jpg",
+      "label_name": "Blueberry leaf",
+      "reason": "exact_sha256"
+    },
+    {
+      "path": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Corn Gray leaf spot/2015070295153021.jpg",
+      "label_name": "Corn Gray leaf spot",
+      "reason": "exact_sha256"
+    },
+    {
+      "path": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Corn Gray leaf spot/corn-gray-leaf-spot-f4.jpg",
+      "label_name": "Corn Gray leaf spot",
+      "reason": "exact_sha256"
+    },
+    {
+      "path": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Corn leaf blight/IMG_42231.jpg",
+      "label_name": "Corn leaf blight",
+      "reason": "exact_sha256"
+    },
+    {
+      "path": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Potato leaf early blight/1421_0.jpeg?itok=FMtmgePj.jpg",
+      "label_name": "Potato leaf early blight",
+      "reason": "exact_sha256"
+    },
+    {
+      "path": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Potato leaf early blight/5816740026_d42ef24413_Phytophthora-Infestans.jpg",
+      "label_name": "Potato leaf early blight",
+      "reason": "exact_sha256"
+    },
+    {
+      "path": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Potato leaf early blight/irish-blight-symptoms-on-potato-leaves-atmf8b.jpg",
+      "label_name": "Potato leaf early blight",
+      "reason": "exact_sha256"
+    },
+    {
+      "path": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Potato leaf late blight/backus-056-potato-blight.jpg",
+      "label_name": "Potato leaf late blight",
+      "reason": "exact_sha256"
+    },
+    {
+      "path": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Tomato Early blight leaf/earlyblightpotato.jpg",
+      "label_name": "Tomato Early blight leaf",
+      "reason": "near_dhash(dist=0)"
+    },
+    {
+      "path": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg",
+      "label_name": "Tomato Septoria leaf spot",
+      "reason": "exact_sha256"
+    },
+    {
+      "path": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Tomato Septoria leaf spot/tomato_V8.jpg",
+      "label_name": "Tomato Septoria leaf spot",
+      "reason": "exact_sha256"
+    },
+    {
+      "path": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Tomato leaf bacterial spot/bacterial-canker3x2400-2ia1kgd.jpg",
+      "label_name": "Tomato leaf bacterial spot",
+      "reason": "near_dhash(dist=0)"
+    },
+    {
+      "path": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Tomato leaf late blight/late_blight1.jpg",
+      "label_name": "Tomato leaf late blight",
+      "reason": "near_dhash(dist=0)"
+    },
+    {
+      "path": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Tomato leaf late blight/tomato-late-blight-foliar-lesions_Scot-Nelson_CC-BY-SA-2.0.jpg",
+      "label_name": "Tomato leaf late blight",
+      "reason": "near_dhash(dist=1)"
+    },
+    {
+      "path": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Tomato leaf yellow virus/tylcv-seminar-1-638.jpg",
+      "label_name": "Tomato leaf yellow virus",
+      "reason": "exact_sha256"
+    }
+  ],
+  "removed_within_train_exact_dups": 1,
+  "clean_counts": {
+    "train": 1854,
+    "val": 466,
+    "test": 236
+  },
+  "raw_audit": {
+    "total_samples": 2572,
+    "corrupted_count": 0,
+    "corrupted_files": [],
+    "exact_cross_split_count": 11,
+    "near_cross_split_count": 4,
+    "exact_cross_split_matches": [
+      {
+        "split_a": "train",
+        "path_a": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Blueberry leaf/blueberry-leaves-normal-above-and-iron-deficient-below-bgahf8.jpg",
+        "split_b": "test",
+        "path_b": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/test/Blueberry leaf/blueberry-leaves-normal-above-and-iron-deficient-below-bgahf8.jpg"
+      },
+      {
+        "split_a": "train",
+        "path_a": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Corn Gray leaf spot/2015070295153021.jpg",
+        "split_b": "test",
+        "path_b": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/test/Corn leaf blight/2015070295153021.jpg"
+      },
+      {
+        "split_a": "train",
+        "path_a": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Corn Gray leaf spot/corn-gray-leaf-spot-f4.jpg",
+        "split_b": "test",
+        "path_b": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/test/Corn leaf blight/corn-gray-leaf-spot-f4.jpg"
+      },
+      {
+        "split_a": "train",
+        "path_a": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Corn leaf blight/IMG_42231.jpg",
+        "split_b": "test",
+        "path_b": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/test/Corn Gray leaf spot/IMG_42231.jpg"
+      },
+      {
+        "split_a": "train",
+        "path_a": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Potato leaf early blight/1421_0.jpeg?itok=FMtmgePj.jpg",
+        "split_b": "test",
+        "path_b": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/test/Potato leaf late blight/1421_0.jpeg?itok=FMtmgePj.jpg"
+      },
+      {
+        "split_a": "train",
+        "path_a": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Potato leaf early blight/5816740026_d42ef24413_Phytophthora-Infestans.jpg",
+        "split_b": "test",
+        "path_b": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/test/Potato leaf late blight/5816740026_d42ef24413_Phytophthora-Infestans.jpg"
+      },
+      {
+        "split_a": "train",
+        "path_a": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Potato leaf early blight/irish-blight-symptoms-on-potato-leaves-atmf8b.jpg",
+        "split_b": "test",
+        "path_b": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/test/Potato leaf late blight/irish-blight-symptoms-on-potato-leaves-atmf8b.jpg"
+      },
+      {
+        "split_a": "train",
+        "path_a": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Potato leaf late blight/backus-056-potato-blight.jpg",
+        "split_b": "test",
+        "path_b": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/test/Potato leaf early blight/backus-056-potato-blight.jpg"
+      },
+      {
+        "split_a": "train",
+        "path_a": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg",
+        "split_b": "test",
+        "path_b": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/test/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg"
+      },
+      {
+        "split_a": "train",
+        "path_a": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Tomato Septoria leaf spot/tomato_V8.jpg",
+        "split_b": "test",
+        "path_b": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/test/Tomato leaf bacterial spot/tomato_V8.jpg"
+      },
+      {
+        "split_a": "train",
+        "path_a": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Tomato leaf yellow virus/tylcv-seminar-1-638.jpg",
+        "split_b": "test",
+        "path_b": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/test/Tomato leaf yellow virus/tylcv-seminar-1-638.jpg"
+      }
+    ],
+    "near_cross_split_matches": [
+      {
+        "split_a": "test",
+        "path_a": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/test/Potato leaf early blight/earlyblightpotato.jpg",
+        "split_b": "train",
+        "path_b": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Tomato Early blight leaf/earlyblightpotato.jpg",
+        "hamming_distance": 0
+      },
+      {
+        "split_a": "test",
+        "path_a": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/test/Potato leaf late blight/5816740026_d42ef24413_Phytophthora-Infestans.jpg",
+        "split_b": "train",
+        "path_b": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Tomato leaf late blight/tomato-late-blight-foliar-lesions_Scot-Nelson_CC-BY-SA-2.0.jpg",
+        "hamming_distance": 1
+      },
+      {
+        "split_a": "test",
+        "path_a": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/test/Tomato leaf bacterial spot/07.17.18-Common_Tomato_Diseases_Canker-258x300.jpg",
+        "split_b": "train",
+        "path_b": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Tomato leaf bacterial spot/bacterial-canker3x2400-2ia1kgd.jpg",
+        "hamming_distance": 0
+      },
+      {
+        "split_a": "test",
+        "path_a": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/test/Tomato leaf late blight/18c.jpg",
+        "split_b": "train",
+        "path_b": "/Users/nitinshukla15/Desktop/NewProject/data/PlantDoc-Dataset/train/Tomato leaf late blight/late_blight1.jpg",
+        "hamming_distance": 0
+      }
+    ],
+    "within_split_exact_duplicates": {
+      "train": 1
+    },
+    "within_split_near_duplicates": {
+      "test": 0,
+      "train": 15
+    }
+  },
+  "clean_audit": {
+    "total_samples": 2556,
+    "corrupted_count": 0,
+    "corrupted_files": [],
+    "exact_cross_split_count": 0,
+    "near_cross_split_count": 0,
+    "exact_cross_split_matches": [],
+    "near_cross_split_matches": [],
+    "within_split_exact_duplicates": {},
+    "within_split_near_duplicates": {
+      "test": 0,
+      "train": 9,
+      "val": 5
+    }
+  },
+  "train_class_distribution": {
+    "Apple Scab Leaf": 67,
+    "Apple leaf": 66,
+    "Apple rust leaf": 62,
+    "Bell_pepper leaf": 42,
+    "Bell_pepper leaf spot": 49,
+    "Blueberry leaf": 82,
+    "Cherry leaf": 38,
+    "Corn Gray leaf spot": 50,
+    "Corn leaf blight": 142,
+    "Corn rust leaf": 85,
+    "Peach leaf": 82,
+    "Potato leaf early blight": 84,
+    "Potato leaf late blight": 76,
+    "Raspberry leaf": 89,
+    "Soyabean leaf": 46,
+    "Squash Powdery mildew leaf": 99,
+    "Strawberry leaf": 70,
+    "Tomato Early blight leaf": 62,
+    "Tomato Septoria leaf spot": 112,
+    "Tomato leaf": 44,
+    "Tomato leaf bacterial spot": 79,
+    "Tomato leaf late blight": 79,
+    "Tomato leaf mosaic virus": 35,
+    "Tomato leaf yellow virus": 55,
+    "Tomato mold leaf": 68,
+    "Tomato two spotted spider mites leaf": 1,
+    "grape leaf": 46,
+    "grape leaf black rot": 44
+  },
+  "val_class_distribution": {
+    "Apple Scab Leaf": 16,
+    "Apple leaf": 16,
+    "Apple rust leaf": 16,
+    "Bell_pepper leaf": 11,
+    "Bell_pepper leaf spot": 13,
+    "Blueberry leaf": 21,
+    "Cherry leaf": 9,
+    "Corn Gray leaf spot": 12,
+    "Corn leaf blight": 36,
+    "Corn rust leaf": 21,
+    "Peach leaf": 20,
+    "Potato leaf early blight": 21,
+    "Potato leaf late blight": 19,
+    "Raspberry leaf": 23,
+    "Soyabean leaf": 11,
+    "Squash Powdery mildew leaf": 25,
+    "Strawberry leaf": 18,
+    "Tomato Early blight leaf": 16,
+    "Tomato Septoria leaf spot": 26,
+    "Tomato leaf": 11,
+    "Tomato leaf bacterial spot": 21,
+    "Tomato leaf late blight": 20,
+    "Tomato leaf mosaic virus": 9,
+    "Tomato leaf yellow virus": 14,
+    "Tomato mold leaf": 17,
+    "Tomato two spotted spider mites leaf": 1,
+    "grape leaf": 11,
+    "grape leaf black rot": 12
+  },
+  "test_class_distribution": {
+    "Apple Scab Leaf": 10,
+    "Apple leaf": 9,
+    "Apple rust leaf": 10,
+    "Bell_pepper leaf": 8,
+    "Bell_pepper leaf spot": 9,
+    "Blueberry leaf": 11,
+    "Cherry leaf": 10,
+    "Corn Gray leaf spot": 4,
+    "Corn leaf blight": 12,
+    "Corn rust leaf": 10,
+    "Peach leaf": 9,
+    "Potato leaf early blight": 8,
+    "Potato leaf late blight": 8,
+    "Raspberry leaf": 7,
+    "Soyabean leaf": 8,
+    "Squash Powdery mildew leaf": 6,
+    "Strawberry leaf": 8,
+    "Tomato Early blight leaf": 9,
+    "Tomato Septoria leaf spot": 11,
+    "Tomato leaf": 8,
+    "Tomato leaf bacterial spot": 9,
+    "Tomato leaf late blight": 10,
+    "Tomato leaf mosaic virus": 10,
+    "Tomato leaf yellow virus": 6,
+    "Tomato mold leaf": 6,
+    "Tomato two spotted spider mites leaf": 0,
+    "grape leaf": 12,
+    "grape leaf black rot": 8
+  }
+}

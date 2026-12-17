@@ -8,20 +8,20 @@ This project reproduces and improves a two-phase transfer learning pipeline for 
 
 # 📋 Table of Contents
 
-* [Project Overview](#-project-overview)
-* [Model Architecture](#️-model-architecture)
-* [Dataset Information](#-dataset-information)
-* [Methodology](#-methodology)
-* [Training Pipeline](#-training-pipeline)
-* [Results](#-results)
-* [Performance Analysis](#-performance-analysis)
-* [Training Visualizations](#-training-visualizations)
-* [Experiment Tracking](#-experiment-tracking)
-* [Technologies Used](#️-technologies-used)
-* [Installation](#-installation)
-* [Usage](#-usage)
-* [Key Findings](#-key-findings)
-* [Developer](#-developer)
+- [Project Overview](#-project-overview)
+- [Model Architecture](#️-model-architecture)
+- [Dataset Information](#-dataset-information)
+- [Methodology](#-methodology)
+- [Training Pipeline](#-training-pipeline)
+- [Results](#-results)
+- [Performance Analysis](#-performance-analysis)
+- [Training Visualizations](#-training-visualizations)
+- [Experiment Tracking](#-experiment-tracking)
+- [Technologies Used](#️-technologies-used)
+- [Installation](#-installation)
+- [Usage](#-usage)
+- [Key Findings](#-key-findings)
+- [Developer](#-developer)
 
 ---
 
@@ -33,11 +33,11 @@ Starting from a pretrained MobileNetV2 model, a two-phase fine-tuning strategy w
 
 ### Key Objectives
 
-* Improve model performance on out-of-distribution field data
-* Implement efficient transfer learning strategies
-* Maintain lightweight inference using MobileNetV2
-* Achieve robust multi-class classification across 28 disease classes
-* Improve domain adaptation from PlantVillage → PlantDoc
+- Improve model performance on out-of-distribution field data
+- Implement efficient transfer learning strategies
+- Maintain lightweight inference using MobileNetV2
+- Achieve robust multi-class classification across 28 disease classes
+- Improve domain adaptation from PlantVillage → PlantDoc
 
 ---
 
@@ -96,11 +96,11 @@ Sequential(
 
 PlantVillage contains clean laboratory images while PlantDoc contains:
 
-* real-world field conditions
-* varying lighting
-* cluttered backgrounds
-* blur and camera noise
-* inconsistent image quality
+- real-world field conditions
+- varying lighting
+- cluttered backgrounds
+- blur and camera noise
+- inconsistent image quality
 
 ---
 
@@ -110,28 +110,28 @@ PlantVillage contains clean laboratory images while PlantDoc contains:
 
 ### Phase 1 — Frozen Backbone Training
 
-* Freeze MobileNetV2 backbone
-* Train custom classifier head only
-* Fixed BatchNorm layers in eval mode
-* AdamW optimizer + warmup scheduler
+- Freeze MobileNetV2 backbone
+- Train custom classifier head only
+- Fixed BatchNorm layers in eval mode
+- AdamW optimizer + warmup scheduler
 
 ### Result
 
-* Validation Accuracy: 43.1%
+- Validation Accuracy: 43.1%
 
 ---
 
 ### Phase 2 — Progressive Fine-Tuning
 
-* Unfreeze last 3 MobileNetV2 blocks
-* Keep BatchNorm frozen
-* Fine-tune deeper feature representations
-* Cosine Annealing Scheduler
+- Unfreeze last 3 MobileNetV2 blocks
+- Keep BatchNorm frozen
+- Fine-tune deeper feature representations
+- Cosine Annealing Scheduler
 
 ### Result
 
-* Best Validation Accuracy: 53.7%
-* Final Test Accuracy: 45.76%
+- Best Validation Accuracy: 53.7%
+- Final Test Accuracy: 45.76%
 
 ---
 
@@ -155,11 +155,11 @@ Evaluate on PlantDoc
 
 # 📈 Results
 
-| Metric | Baseline | Final Model | Improvement |
-|---|---|---|---|
-| Validation Accuracy | 40.7% | 53.7% | +13.0% |
-| Test Accuracy | 19.49% | 45.76% | +26.27% |
-| Weighted F1 Score | 47.0% | 43.74% | -3.26% |
+| Metric              | Baseline | Final Model | Improvement |
+| ------------------- | -------- | ----------- | ----------- |
+| Validation Accuracy | 40.7%    | 53.7%       | +13.0%      |
+| Test Accuracy       | 19.49%   | 45.76%      | +26.27%     |
+| Weighted F1 Score   | 47.0%    | 43.74%      | -3.26%      |
 
 ---
 
@@ -221,18 +221,17 @@ Evaluate on PlantDoc
 
 ---
 
-
 # 📊 Experiment Tracking
 
 Tracked using Weights & Biases:
 
-* train loss
-* validation loss
-* validation accuracy
-* weighted F1 score
-* learning rate
-* epoch metrics
-* batch loss
+- train loss
+- validation loss
+- validation accuracy
+- weighted F1 score
+- learning rate
+- epoch metrics
+- batch loss
 
 ---
 
@@ -322,29 +321,29 @@ Implemented a MobileNetV2 transfer learning pipeline for real-world plant diseas
 
 ### Phase 1 — Frozen Backbone Training
 
-* Freeze MobileNetV2 backbone
-* Train custom classifier head only
-* Keep BatchNorm layers fixed in eval mode
-* AdamW optimizer with warmup scheduling
+- Freeze MobileNetV2 backbone
+- Train custom classifier head only
+- Keep BatchNorm layers fixed in eval mode
+- AdamW optimizer with warmup scheduling
 
 ### Result
 
-* Validation Accuracy: **43.1%**
+- Validation Accuracy: **43.1%**
 
 ---
 
 ### Phase 2 — Progressive Fine-Tuning
 
-* Unfreeze final 3 MobileNetV2 blocks
-* Fine-tune deeper feature representations
-* Maintain frozen BatchNorm statistics
-* Cosine Annealing scheduler
+- Unfreeze final 3 MobileNetV2 blocks
+- Fine-tune deeper feature representations
+- Maintain frozen BatchNorm statistics
+- Cosine Annealing scheduler
 
 ### Result
 
-* Best Validation Accuracy: **53.7%**
-* Final Test Accuracy: **45.76%**
-* Weighted F1 Score: **43.74%**
+- Best Validation Accuracy: **53.7%**
+- Final Test Accuracy: **45.76%**
+- Weighted F1 Score: **43.74%**
 
 ---
 
@@ -352,43 +351,29 @@ Implemented a MobileNetV2 transfer learning pipeline for real-world plant diseas
 
 PlantVillage contains clean laboratory images while PlantDoc contains:
 
-* varying lighting conditions
-* cluttered backgrounds
-* blur and camera noise
-* inconsistent image quality
-* real-world agricultural field conditions
+- varying lighting conditions
+- cluttered backgrounds
+- blur and camera noise
+- inconsistent image quality
+- real-world agricultural field conditions
 
 ---
 
 ## Key Training Improvements
 
-* Custom 3-layer classifier head improved feature adaptation
-* Progressive unfreezing stabilized transfer learning
-* Data augmentation improved generalization performance
-* Fixed BatchNorm prevented pretrained feature drift
-* Cosine scheduling improved Phase 2 fine-tuning stability
+- Custom 3-layer classifier head improved feature adaptation
+- Progressive unfreezing stabilized transfer learning
+- Data augmentation improved generalization performance
+- Fixed BatchNorm prevented pretrained feature drift
+- Cosine scheduling improved Phase 2 fine-tuning stability
 
 ---
 
 ## Technical Highlights
 
-* 28-class multi-class classification pipeline
-* HuggingFace Transformers + PyTorch implementation
-* GPU training on Google Colab T4
-* Experiment tracking using Weights & Biases
-* Transfer learning with MobileNetV2
-* Real-world agricultural computer vision application
-
-# 👨‍💻 Developer
-
-## Chinmoy Deb
-
-### VIT Vellore
-
-AI • Deep Learning • Computer Vision 🌱
-
----
-
-# 📅 Last Updated
-
-May 2026
+- 28-class multi-class classification pipeline
+- HuggingFace Transformers + PyTorch implementation
+- GPU training on Google Colab T4
+- Experiment tracking using Weights & Biases
+- Transfer learning with MobileNetV2
+- Real-world agricultural computer vision application

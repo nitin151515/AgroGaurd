@@ -1,0 +1,255 @@
+{
+  "orig_ckpt_plantdoc_val_imagenet": {
+    "num_samples": 466,
+    "accuracy": 0.6631,
+    "macro_precision": 0.6739,
+    "macro_recall": 0.6285,
+    "macro_f1": 0.6271,
+    "macro_f1_present": 0.6271,
+    "weighted_f1": 0.6548,
+    "loss_nll": 1.1942
+  },
+  "orig_ckpt_plantdoc_test_imagenet": {
+    "num_samples": 236,
+    "accuracy": 0.4576,
+    "macro_precision": 0.4687,
+    "macro_recall": 0.4453,
+    "macro_f1": 0.4196,
+    "macro_f1_present": 0.4351,
+    "weighted_f1": 0.4379,
+    "loss_nll": 1.7601
+  },
+  "orig_ckpt_per_class_test": {
+    "Apple Scab Leaf": {
+      "precision": 0.125,
+      "recall": 0.1,
+      "f1-score": 0.1111111111111111,
+      "support": 10.0
+    },
+    "Apple leaf": {
+      "precision": 0.25,
+      "recall": 0.4444444444444444,
+      "f1-score": 0.32,
+      "support": 9.0
+    },
+    "Apple rust leaf": {
+      "precision": 0.5714285714285714,
+      "recall": 0.4,
+      "f1-score": 0.47058823529411764,
+      "support": 10.0
+    },
+    "Bell_pepper leaf": {
+      "precision": 0.3333333333333333,
+      "recall": 0.125,
+      "f1-score": 0.18181818181818182,
+      "support": 8.0
+    },
+    "Bell_pepper leaf spot": {
+      "precision": 0.4166666666666667,
+      "recall": 0.5555555555555556,
+      "f1-score": 0.47619047619047616,
+      "support": 9.0
+    },
+    "Blueberry leaf": {
+      "precision": 0.46153846153846156,
+      "recall": 0.5454545454545454,
+      "f1-score": 0.5,
+      "support": 11.0
+    },
+    "Cherry leaf": {
+      "precision": 1.0,
+      "recall": 0.1,
+      "f1-score": 0.18181818181818182,
+      "support": 10.0
+    },
+    "Corn Gray leaf spot": {
+      "precision": 0.2222222222222222,
+      "recall": 0.5,
+      "f1-score": 0.3076923076923077,
+      "support": 4.0
+    },
+    "Corn leaf blight": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 12.0
+    },
+    "Corn rust leaf": {
+      "precision": 0.8888888888888888,
+      "recall": 0.8,
+      "f1-score": 0.8421052631578947,
+      "support": 10.0
+    },
+    "Peach leaf": {
+      "precision": 0.2857142857142857,
+      "recall": 0.4444444444444444,
+      "f1-score": 0.34782608695652173,
+      "support": 9.0
+    },
+    "Potato leaf early blight": {
+      "precision": 0.5,
+      "recall": 0.75,
+      "f1-score": 0.6,
+      "support": 8.0
+    },
+    "Potato leaf late blight": {
+      "precision": 0.3333333333333333,
+      "recall": 0.125,
+      "f1-score": 0.18181818181818182,
+      "support": 8.0
+    },
+    "Raspberry leaf": {
+      "precision": 0.6,
+      "recall": 0.8571428571428571,
+      "f1-score": 0.7058823529411765,
+      "support": 7.0
+    },
+    "Soyabean leaf": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 8.0
+    },
+    "Squash Powdery mildew leaf": {
+      "precision": 0.5555555555555556,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.6666666666666666,
+      "support": 6.0
+    },
+    "Strawberry leaf": {
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "f1-score": 0.9411764705882353,
+      "support": 8.0
+    },
+    "Tomato Early blight leaf": {
+      "precision": 0.4444444444444444,
+      "recall": 0.4444444444444444,
+      "f1-score": 0.4444444444444444,
+      "support": 9.0
+    },
+    "Tomato Septoria leaf spot": {
+      "precision": 0.3181818181818182,
+      "recall": 0.6363636363636364,
+      "f1-score": 0.42424242424242425,
+      "support": 11.0
+    },
+    "Tomato leaf": {
+      "precision": 0.5,
+      "recall": 0.125,
+      "f1-score": 0.2,
+      "support": 8.0
+    },
+    "Tomato leaf bacterial spot": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 9.0
+    },
+    "Tomato leaf late blight": {
+      "precision": 0.38461538461538464,
+      "recall": 0.5,
+      "f1-score": 0.43478260869565216,
+      "support": 10.0
+    },
+    "Tomato leaf mosaic virus": {
+      "precision": 0.3333333333333333,
+      "recall": 0.1,
+      "f1-score": 0.15384615384615385,
+      "support": 10.0
+    },
+    "Tomato leaf yellow virus": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 6.0
+    },
+    "Tomato mold leaf": {
+      "precision": 0.14285714285714285,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.2,
+      "support": 6.0
+    },
+    "Tomato two spotted spider mites leaf": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "grape leaf": {
+      "precision": 0.9,
+      "recall": 0.75,
+      "f1-score": 0.8181818181818182,
+      "support": 12.0
+    },
+    "grape leaf black rot": {
+      "precision": 0.6666666666666666,
+      "recall": 0.5,
+      "f1-score": 0.5714285714285714,
+      "support": 8.0
+    },
+    "accuracy": 0.4576271186440678,
+    "macro avg": {
+      "precision": 0.4686667499167499,
+      "recall": 0.4453398783755927,
+      "f1-score": 0.4195816501270994,
+      "support": 236.0
+    },
+    "weighted avg": {
+      "precision": 0.49592439105150965,
+      "recall": 0.4576271186440678,
+      "f1-score": 0.43787594649287603,
+      "support": 236.0
+    }
+  },
+  "orig_ckpt_plantvillage_test_imagenet": {
+    "num_samples": 7701,
+    "accuracy": 0.3267,
+    "macro_precision": 0.3878,
+    "macro_recall": 0.343,
+    "macro_f1": 0.2962,
+    "macro_f1_present": 0.2962,
+    "weighted_f1": 0.2883,
+    "loss_nll": 2.3539
+  },
+  "zeroshot_pv_to_plantdoc_test_imagenet": {
+    "num_samples": 236,
+    "accuracy": 0.2712,
+    "macro_precision": 0.2532,
+    "macro_recall": 0.2635,
+    "macro_f1": 0.2132,
+    "macro_f1_present": 0.2211,
+    "weighted_f1": 0.2247,
+    "loss_nll": 3.6457
+  },
+  "zeroshot_pv_in_domain_test_imagenet": {
+    "num_samples": 7701,
+    "accuracy": 0.5333,
+    "macro_precision": 0.6977,
+    "macro_recall": 0.5739,
+    "macro_f1": 0.5201,
+    "macro_f1_present": 0.5201,
+    "weighted_f1": 0.5441,
+    "loss_nll": 1.6453
+  },
+  "zeroshot_pv_to_plantdoc_test_hf_mobilenet_v2": {
+    "num_samples": 236,
+    "accuracy": 0.339,
+    "macro_precision": 0.3277,
+    "macro_recall": 0.3278,
+    "macro_f1": 0.2804,
+    "macro_f1_present": 0.2907,
+    "weighted_f1": 0.2953,
+    "loss_nll": 2.8801
+  },
+  "zeroshot_pv_in_domain_test_hf_mobilenet_v2": {
+    "num_samples": 7701,
+    "accuracy": 0.957,
+    "macro_precision": 0.9533,
+    "macro_recall": 0.951,
+    "macro_f1": 0.9503,
+    "macro_f1_present": 0.9503,
+    "weighted_f1": 0.9572,
+    "loss_nll": 0.1291
+  }
+}

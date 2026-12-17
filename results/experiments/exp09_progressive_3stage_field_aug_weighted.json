@@ -1,0 +1,557 @@
+{
+  "name": "exp09_progressive_3stage_field_aug_weighted",
+  "description": "3-stage progressive AdamW + field aug + sqrt inverse-frequency class weights",
+  "seed": 42,
+  "norm_mode": "hf_mobilenet_v2",
+  "aug_mode": "field_robust",
+  "use_class_weights": true,
+  "label_smoothing": 0.05,
+  "elapsed_sec": 710.94,
+  "checkpoint_path": "checkpoints/exp09_progressive_3stage_field_aug_weighted/best_model.pth",
+  "best_summary": {
+    "best_epoch": 23,
+    "best_stage": "s3_last8",
+    "best_val_acc": 0.5772532188841202,
+    "best_val_macro_f1": 0.5385431316794989,
+    "best_val_weighted_f1": 0.5705877901817382,
+    "best_val_loss": 1.3730525076389313
+  },
+  "val_metrics": {
+    "accuracy": 0.5773,
+    "macro_precision": 0.5692,
+    "macro_recall": 0.5552,
+    "macro_f1": 0.5385,
+    "weighted_f1": 0.5706,
+    "loss_nll": 1.3757
+  },
+  "test_metrics": {
+    "accuracy": 0.5254,
+    "macro_precision": 0.5541,
+    "macro_recall": 0.5074,
+    "macro_f1": 0.4918,
+    "macro_f1_present": 0.5101,
+    "weighted_f1": 0.5132,
+    "loss_nll": 1.4844
+  },
+  "test_per_class": {
+    "Apple Scab Leaf": {
+      "precision": 0.4166666666666667,
+      "recall": 0.5,
+      "f1-score": 0.45454545454545453,
+      "support": 10.0
+    },
+    "Apple leaf": {
+      "precision": 0.2692307692307692,
+      "recall": 0.7777777777777778,
+      "f1-score": 0.4,
+      "support": 9.0
+    },
+    "Apple rust leaf": {
+      "precision": 0.5833333333333334,
+      "recall": 0.7,
+      "f1-score": 0.6363636363636364,
+      "support": 10.0
+    },
+    "Bell_pepper leaf": {
+      "precision": 0.2,
+      "recall": 0.125,
+      "f1-score": 0.15384615384615385,
+      "support": 8.0
+    },
+    "Bell_pepper leaf spot": {
+      "precision": 0.5,
+      "recall": 0.4444444444444444,
+      "f1-score": 0.47058823529411764,
+      "support": 9.0
+    },
+    "Blueberry leaf": {
+      "precision": 0.375,
+      "recall": 0.2727272727272727,
+      "f1-score": 0.3157894736842105,
+      "support": 11.0
+    },
+    "Cherry leaf": {
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1-score": 0.3333333333333333,
+      "support": 10.0
+    },
+    "Corn Gray leaf spot": {
+      "precision": 0.14285714285714285,
+      "recall": 0.25,
+      "f1-score": 0.18181818181818182,
+      "support": 4.0
+    },
+    "Corn leaf blight": {
+      "precision": 0.8333333333333334,
+      "recall": 0.4166666666666667,
+      "f1-score": 0.5555555555555556,
+      "support": 12.0
+    },
+    "Corn rust leaf": {
+      "precision": 0.6428571428571429,
+      "recall": 0.9,
+      "f1-score": 0.75,
+      "support": 10.0
+    },
+    "Peach leaf": {
+      "precision": 0.5714285714285714,
+      "recall": 0.4444444444444444,
+      "f1-score": 0.5,
+      "support": 9.0
+    },
+    "Potato leaf early blight": {
+      "precision": 0.3333333333333333,
+      "recall": 0.25,
+      "f1-score": 0.2857142857142857,
+      "support": 8.0
+    },
+    "Potato leaf late blight": {
+      "precision": 0.2727272727272727,
+      "recall": 0.375,
+      "f1-score": 0.3157894736842105,
+      "support": 8.0
+    },
+    "Raspberry leaf": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 7.0
+    },
+    "Soyabean leaf": {
+      "precision": 0.4166666666666667,
+      "recall": 0.625,
+      "f1-score": 0.5,
+      "support": 8.0
+    },
+    "Squash Powdery mildew leaf": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1-score": 0.8571428571428571,
+      "support": 6.0
+    },
+    "Strawberry leaf": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "Tomato Early blight leaf": {
+      "precision": 0.5,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.64,
+      "support": 9.0
+    },
+    "Tomato Septoria leaf spot": {
+      "precision": 0.5,
+      "recall": 0.5454545454545454,
+      "f1-score": 0.5217391304347826,
+      "support": 11.0
+    },
+    "Tomato leaf": {
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1-score": 0.4,
+      "support": 8.0
+    },
+    "Tomato leaf bacterial spot": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 9.0
+    },
+    "Tomato leaf late blight": {
+      "precision": 0.6,
+      "recall": 0.6,
+      "f1-score": 0.6,
+      "support": 10.0
+    },
+    "Tomato leaf mosaic virus": {
+      "precision": 0.3333333333333333,
+      "recall": 0.1,
+      "f1-score": 0.15384615384615385,
+      "support": 10.0
+    },
+    "Tomato leaf yellow virus": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 6.0
+    },
+    "Tomato mold leaf": {
+      "precision": 0.2727272727272727,
+      "recall": 0.5,
+      "f1-score": 0.35294117647058826,
+      "support": 6.0
+    },
+    "Tomato two spotted spider mites leaf": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "grape leaf": {
+      "precision": 1.0,
+      "recall": 0.9166666666666666,
+      "f1-score": 0.9565217391304348,
+      "support": 12.0
+    },
+    "grape leaf black rot": {
+      "precision": 1.0,
+      "recall": 0.625,
+      "f1-score": 0.7692307692307693,
+      "support": 8.0
+    },
+    "accuracy": 0.5254237288135594,
+    "macro avg": {
+      "precision": 0.5540533870891015,
+      "recall": 0.5073953823953824,
+      "f1-score": 0.4918368670271927,
+      "support": 236.0
+    },
+    "weighted avg": {
+      "precision": 0.5823832593959712,
+      "recall": 0.5254237288135594,
+      "f1-score": 0.5132133240204678,
+      "support": 236.0
+    }
+  },
+  "history": [
+    {
+      "global_epoch": 1,
+      "stage": "s1_frozen",
+      "stage_epoch": 1,
+      "tr_loss": 3.2219781259010576,
+      "tr_acc": 0.1494066882416397,
+      "val_loss": 2.2773488014936447,
+      "val_acc": 0.33261802575107297,
+      "val_macro_f1": 0.24927914923009578,
+      "val_weighted_f1": 0.2916339438192274,
+      "is_best": true
+    },
+    {
+      "global_epoch": 2,
+      "stage": "s1_frozen",
+      "stage_epoch": 2,
+      "tr_loss": 2.5664862353226234,
+      "tr_acc": 0.307982740021575,
+      "val_loss": 1.9508404582738876,
+      "val_acc": 0.3969957081545064,
+      "val_macro_f1": 0.349647142869339,
+      "val_weighted_f1": 0.3762043143811358,
+      "is_best": true
+    },
+    {
+      "global_epoch": 3,
+      "stage": "s1_frozen",
+      "stage_epoch": 3,
+      "tr_loss": 2.373680457986634,
+      "tr_acc": 0.35329018338727075,
+      "val_loss": 1.738524742424488,
+      "val_acc": 0.48497854077253216,
+      "val_macro_f1": 0.41135505530157807,
+      "val_weighted_f1": 0.4603768260956767,
+      "is_best": true
+    },
+    {
+      "global_epoch": 4,
+      "stage": "s1_frozen",
+      "stage_epoch": 4,
+      "tr_loss": 2.2489682292116098,
+      "tr_acc": 0.39158576051779936,
+      "val_loss": 1.6846656799316406,
+      "val_acc": 0.48497854077253216,
+      "val_macro_f1": 0.4372553018038817,
+      "val_weighted_f1": 0.4741444754385796,
+      "is_best": true
+    },
+    {
+      "global_epoch": 5,
+      "stage": "s1_frozen",
+      "stage_epoch": 5,
+      "tr_loss": 2.1920639132631234,
+      "tr_acc": 0.4120819848975189,
+      "val_loss": 1.6487832814455032,
+      "val_acc": 0.4871244635193133,
+      "val_macro_f1": 0.440651657232357,
+      "val_weighted_f1": 0.48267563224158716,
+      "is_best": true
+    },
+    {
+      "global_epoch": 6,
+      "stage": "s1_frozen",
+      "stage_epoch": 6,
+      "tr_loss": 2.133326978519045,
+      "tr_acc": 0.44228694714131606,
+      "val_loss": 1.6194861382246017,
+      "val_acc": 0.49141630901287553,
+      "val_macro_f1": 0.43339389920460997,
+      "val_weighted_f1": 0.4770334730295661,
+      "is_best": false
+    },
+    {
+      "global_epoch": 7,
+      "stage": "s2_last4",
+      "stage_epoch": 1,
+      "tr_loss": 2.3039200100405464,
+      "tr_acc": 0.3856526429341963,
+      "val_loss": 1.6236006915569305,
+      "val_acc": 0.44206008583690987,
+      "val_macro_f1": 0.3769573388113117,
+      "val_weighted_f1": 0.42404549687045456,
+      "is_best": false
+    },
+    {
+      "global_epoch": 8,
+      "stage": "s2_last4",
+      "stage_epoch": 2,
+      "tr_loss": 2.1466439181360704,
+      "tr_acc": 0.4250269687162891,
+      "val_loss": 1.5954407006502151,
+      "val_acc": 0.48497854077253216,
+      "val_macro_f1": 0.412404572582323,
+      "val_weighted_f1": 0.45798294213903007,
+      "is_best": false
+    },
+    {
+      "global_epoch": 9,
+      "stage": "s2_last4",
+      "stage_epoch": 3,
+      "tr_loss": 2.0282724787449014,
+      "tr_acc": 0.47303128371089537,
+      "val_loss": 1.4848342686891556,
+      "val_acc": 0.47639484978540775,
+      "val_macro_f1": 0.42890561972688046,
+      "val_weighted_f1": 0.467826571793117,
+      "is_best": false
+    },
+    {
+      "global_epoch": 10,
+      "stage": "s2_last4",
+      "stage_epoch": 4,
+      "tr_loss": 1.8998954337218712,
+      "tr_acc": 0.5129449838187702,
+      "val_loss": 1.3963900655508041,
+      "val_acc": 0.5257510729613734,
+      "val_macro_f1": 0.4815808108828512,
+      "val_weighted_f1": 0.516355174187933,
+      "is_best": true
+    },
+    {
+      "global_epoch": 11,
+      "stage": "s2_last4",
+      "stage_epoch": 5,
+      "tr_loss": 1.8167145354994412,
+      "tr_acc": 0.5469255663430421,
+      "val_loss": 1.4176017940044403,
+      "val_acc": 0.51931330472103,
+      "val_macro_f1": 0.46784482435204905,
+      "val_weighted_f1": 0.5106790308970123,
+      "is_best": false
+    },
+    {
+      "global_epoch": 12,
+      "stage": "s2_last4",
+      "stage_epoch": 6,
+      "tr_loss": 1.7412257996098748,
+      "tr_acc": 0.5625674217907227,
+      "val_loss": 1.3147935196757317,
+      "val_acc": 0.5407725321888412,
+      "val_macro_f1": 0.48908584957613993,
+      "val_weighted_f1": 0.5289019981942863,
+      "is_best": true
+    },
+    {
+      "global_epoch": 13,
+      "stage": "s2_last4",
+      "stage_epoch": 7,
+      "tr_loss": 1.7196474054764057,
+      "tr_acc": 0.5765911542610572,
+      "val_loss": 1.357937403023243,
+      "val_acc": 0.5450643776824035,
+      "val_macro_f1": 0.49249302927019445,
+      "val_weighted_f1": 0.5309960446752251,
+      "is_best": true
+    },
+    {
+      "global_epoch": 14,
+      "stage": "s2_last4",
+      "stage_epoch": 8,
+      "tr_loss": 1.687221529154942,
+      "tr_acc": 0.5738942826321467,
+      "val_loss": 1.3546094000339508,
+      "val_acc": 0.5493562231759657,
+      "val_macro_f1": 0.5065907292302416,
+      "val_weighted_f1": 0.5410020526398398,
+      "is_best": true
+    },
+    {
+      "global_epoch": 15,
+      "stage": "s2_last4",
+      "stage_epoch": 9,
+      "tr_loss": 1.6632950429258675,
+      "tr_acc": 0.5868392664509169,
+      "val_loss": 1.4270775988698006,
+      "val_acc": 0.5364806866952789,
+      "val_macro_f1": 0.5011674794495115,
+      "val_weighted_f1": 0.5304332155014032,
+      "is_best": false
+    },
+    {
+      "global_epoch": 16,
+      "stage": "s2_last4",
+      "stage_epoch": 10,
+      "tr_loss": 1.6667221702378372,
+      "tr_acc": 0.593311758360302,
+      "val_loss": 1.3571684807538986,
+      "val_acc": 0.5343347639484979,
+      "val_macro_f1": 0.5012678752842676,
+      "val_weighted_f1": 0.5371367003927473,
+      "is_best": false
+    },
+    {
+      "global_epoch": 17,
+      "stage": "s3_last8",
+      "stage_epoch": 1,
+      "tr_loss": 1.8029835840751385,
+      "tr_acc": 0.540453074433657,
+      "val_loss": 1.4822800904512405,
+      "val_acc": 0.49356223175965663,
+      "val_macro_f1": 0.45292489394738183,
+      "val_weighted_f1": 0.48029790553097396,
+      "is_best": false
+    },
+    {
+      "global_epoch": 18,
+      "stage": "s3_last8",
+      "stage_epoch": 2,
+      "tr_loss": 1.751191024122567,
+      "tr_acc": 0.558252427184466,
+      "val_loss": 1.3687263578176498,
+      "val_acc": 0.5429184549356223,
+      "val_macro_f1": 0.501775262012322,
+      "val_weighted_f1": 0.5365024077719291,
+      "is_best": false
+    },
+    {
+      "global_epoch": 19,
+      "stage": "s3_last8",
+      "stage_epoch": 3,
+      "tr_loss": 1.6633107025047829,
+      "tr_acc": 0.5868392664509169,
+      "val_loss": 1.3408375158905983,
+      "val_acc": 0.5450643776824035,
+      "val_macro_f1": 0.5049903678983986,
+      "val_weighted_f1": 0.5374970222503404,
+      "is_best": false
+    },
+    {
+      "global_epoch": 20,
+      "stage": "s3_last8",
+      "stage_epoch": 4,
+      "tr_loss": 1.6406447332480858,
+      "tr_acc": 0.5884573894282632,
+      "val_loss": 1.3192150443792343,
+      "val_acc": 0.5579399141630901,
+      "val_macro_f1": 0.5110010434080455,
+      "val_weighted_f1": 0.5458879727134143,
+      "is_best": true
+    },
+    {
+      "global_epoch": 21,
+      "stage": "s3_last8",
+      "stage_epoch": 5,
+      "tr_loss": 1.5746164959052513,
+      "tr_acc": 0.6240560949298813,
+      "val_loss": 1.3901936039328575,
+      "val_acc": 0.572961373390558,
+      "val_macro_f1": 0.5315398705755418,
+      "val_weighted_f1": 0.565700969999588,
+      "is_best": true
+    },
+    {
+      "global_epoch": 22,
+      "stage": "s3_last8",
+      "stage_epoch": 6,
+      "tr_loss": 1.547739853119028,
+      "tr_acc": 0.6316073354908306,
+      "val_loss": 1.2790927290916443,
+      "val_acc": 0.5686695278969958,
+      "val_macro_f1": 0.5173072219835123,
+      "val_weighted_f1": 0.5539244870809584,
+      "is_best": false
+    },
+    {
+      "global_epoch": 23,
+      "stage": "s3_last8",
+      "stage_epoch": 7,
+      "tr_loss": 1.5276049437194035,
+      "tr_acc": 0.6321467098166127,
+      "val_loss": 1.3730525076389313,
+      "val_acc": 0.5772532188841202,
+      "val_macro_f1": 0.5385431316794989,
+      "val_weighted_f1": 0.5705877901817382,
+      "is_best": true
+    },
+    {
+      "global_epoch": 24,
+      "stage": "s3_last8",
+      "stage_epoch": 8,
+      "tr_loss": 1.4732955694198608,
+      "tr_acc": 0.6461704422869471,
+      "val_loss": 1.3144234493374825,
+      "val_acc": 0.5665236051502146,
+      "val_macro_f1": 0.5227251615943634,
+      "val_weighted_f1": 0.5554538790922656,
+      "is_best": false
+    },
+    {
+      "global_epoch": 25,
+      "stage": "s3_last8",
+      "stage_epoch": 9,
+      "tr_loss": 1.4817281735354457,
+      "tr_acc": 0.6607335490830637,
+      "val_loss": 1.282324269413948,
+      "val_acc": 0.5708154506437768,
+      "val_macro_f1": 0.5320500500376832,
+      "val_weighted_f1": 0.564370012941272,
+      "is_best": false
+    },
+    {
+      "global_epoch": 26,
+      "stage": "s3_last8",
+      "stage_epoch": 10,
+      "tr_loss": 1.4561637547509423,
+      "tr_acc": 0.6650485436893204,
+      "val_loss": 1.4041707143187523,
+      "val_acc": 0.5579399141630901,
+      "val_macro_f1": 0.5186313323769508,
+      "val_weighted_f1": 0.5532074614687505,
+      "is_best": false
+    },
+    {
+      "global_epoch": 27,
+      "stage": "s3_last8",
+      "stage_epoch": 11,
+      "tr_loss": 1.4525562668668812,
+      "tr_acc": 0.6677454153182308,
+      "val_loss": 1.4056032374501228,
+      "val_acc": 0.5343347639484979,
+      "val_macro_f1": 0.4942325616310561,
+      "val_weighted_f1": 0.5250422587200448,
+      "is_best": false
+    },
+    {
+      "global_epoch": 28,
+      "stage": "s3_last8",
+      "stage_epoch": 12,
+      "tr_loss": 1.4546083581858669,
+      "tr_acc": 0.6612729234088457,
+      "val_loss": 1.3638048954308033,
+      "val_acc": 0.5665236051502146,
+      "val_macro_f1": 0.507110246826934,
+      "val_weighted_f1": 0.5520227553942354,
+      "is_best": false
+    }
+  ]
+}

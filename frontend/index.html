@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgroGuard — Calibrated &amp; Explainable Plant Disease Detection</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-badge">AG</span>
+        <div>
+          <h1>AgroGuard</h1>
+          <p>Calibrated &amp; Explainable Plant Disease Diagnostics</p>
+        </div>
+      </div>
+      <div id="model-status-pill" class="status-pill status-loading">Connecting to model...</div>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <!-- Left Column: Input & Controls -->
+    <section class="card input-card">
+      <div class="card-header">
+        <h2>Leaf Image Input</h2>
+        <div class="input-mode-tabs">
+          <button id="tab-upload" class="tab-btn active" type="button">Upload File</button>
+          <button id="tab-camera" class="tab-btn" type="button">Camera Capture</button>
+        </div>
+      </div>
+
+      <div id="upload-panel">
+        <label id="drop-zone" class="drop-zone" for="file-input">
+          <input id="file-input" type="file" accept="image/jpeg,image/png,image/webp" hidden />
+          <div class="drop-icon">&#127807;</div>
+          <p class="drop-title">Drop a plant leaf photo here or click to browse</p>
+          <p class="drop-sub">Supports JPEG, PNG, WEBP up to 10 MB</p>
+        </label>
+      </div>
+
+      <div id="camera-panel" class="camera-panel hidden">
+        <div class="camera-frame">
+          <video id="camera-video" autoplay playsinline muted></video>
+          <canvas id="camera-canvas" hidden></canvas>
+        </div>
+        <div class="camera-actions">
+          <button id="start-camera-btn" class="btn btn-secondary" type="button">Start Camera</button>
+          <button id="capture-btn" class="btn btn-primary" type="button" disabled>Capture Leaf</button>
+          <button id="stop-camera-btn" class="btn btn-ghost" type="button" disabled>Stop</button>
+        </div>
+        <p id="camera-error" class="inline-error hidden"></p>
+      </div>
+
+      <div class="controls-box">
+        <div class="control-row">
+          <label for="conf-slider">
+            Abstention Confidence Threshold: <strong id="conf-slider-val">45%</strong>
+          </label>
+          <input id="conf-slider" type="range" min="15" max="85" step="5" value="45" />
+        </div>
+        <label class="checkbox-row">
+          <input id="gradcam-toggle" type="checkbox" checked />
+          <span>Generate Grad-CAM spatial attribution heatmap</span>
+        </label>
+        <button id="analyze-btn" class="btn btn-primary btn-full" type="button" disabled>
+          Analyze Leaf Sample
+        </button>
+      </div>
+
+      <div id="api-error" class="alert alert-error hidden"></div>
+    </section>
+
+    <!-- Right Column: Visual Inspection & Calibrated Results -->
+    <section class="card results-card">
+      <div class="card-header">
+        <h2>Diagnostic Output &amp; Explainability</h2>
+        <div id="latency-badge" class="latency-badge hidden"></div>
+      </div>
+
+      <div id="empty-state" class="empty-state">
+        <p>Select or capture a leaf image and click <strong>Analyze Leaf Sample</strong>.</p>
+        <p class="empty-sub">AgroGuard evaluates 28 plant disease classes using temperature-scaled confidence, predictive entropy, and Grad-CAM attribution.</p>
+      </div>
+
+      <div id="results-content" class="hidden">
+        <!-- Uncertainty / Abstention Banner -->
+        <div id="status-banner" class="alert"></div>
+
+        <!-- Visual Comparison -->
+        <div class="visual-section">
+          <div class="visual-tabs">
+            <button class="vis-tab active" data-view="overlay" type="button">Grad-CAM Overlay</button>
+            <button class="vis-tab" data-view="original" type="button">Original Leaf</button>
+            <button class="vis-tab" data-view="heatmap" type="button">Raw Heatmap</button>
+          </div>
+          <div class="preview-box">
+            <img id="preview-img" alt="Leaf visual diagnostic preview" />
+          </div>
+          <p id="saliency-note" class="saliency-note"></p>
+        </div>
+
+        <!-- Top-3 Predictions -->
+        <div class="predictions-section">
+          <h3 id="top3-heading">Top-3 Calibrated Predictions</h3>
+          <div id="top3-list" class="top3-list"></div>
+        </div>
+
+        <!-- Reliability Metrics Grid -->
+        <div class="metrics-grid">
+          <div class="metric-tile">
+            <span class="metric-label">Calibrated Confidence</span>
+            <strong id="m-conf">-</strong>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Normalized Entropy</span>
+            <strong id="m-entropy">-</strong>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Top-2 Margin</span>
+            <strong id="m-margin">-</strong>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Temperature (T)</span>
+            <strong id="m-temp">-</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>AgroGuard Research System &bull; MobileNetV2 Transfer Learning &bull; Original baseline by Chinmoy Deb</span>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

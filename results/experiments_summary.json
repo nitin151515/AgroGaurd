@@ -1,0 +1,326 @@
+{
+  "exp01_repro_twophase_imagenet": {
+    "name": "exp01_repro_twophase_imagenet",
+    "description": "Original 2-phase strategy on leakage-free splits with ImageNet norm and baseline aug",
+    "seed": 42,
+    "norm_mode": "imagenet",
+    "aug_mode": "baseline",
+    "use_class_weights": false,
+    "label_smoothing": 0.1,
+    "elapsed_sec": 267.01,
+    "checkpoint_path": "checkpoints/exp01_repro_twophase_imagenet/best_model.pth",
+    "best_summary": {
+      "best_epoch": 24,
+      "best_stage": "p2_last3",
+      "best_val_acc": 0.5107296137339056,
+      "best_val_macro_f1": 0.4539791238635031,
+      "best_val_weighted_f1": 0.49272343709231525,
+      "best_val_loss": 1.6121488213539124
+    },
+    "val_metrics": {
+      "accuracy": 0.5107,
+      "macro_precision": 0.4962,
+      "macro_recall": 0.4593,
+      "macro_f1": 0.454,
+      "weighted_f1": 0.4927,
+      "loss_nll": 1.593
+    },
+    "test_metrics": {
+      "accuracy": 0.4449,
+      "macro_precision": 0.4119,
+      "macro_recall": 0.4157,
+      "macro_f1": 0.3843,
+      "macro_f1_present": 0.3985,
+      "weighted_f1": 0.4091,
+      "loss_nll": 1.7854
+    }
+  },
+  "exp02_frozen_backbone_hf_norm": {
+    "name": "exp02_frozen_backbone_hf_norm",
+    "description": "Frozen backbone only with matched HF [-1,1] normalization",
+    "seed": 42,
+    "norm_mode": "hf_mobilenet_v2",
+    "aug_mode": "baseline",
+    "use_class_weights": false,
+    "label_smoothing": 0.1,
+    "elapsed_sec": 169.01,
+    "checkpoint_path": "checkpoints/exp02_frozen_backbone_hf_norm/best_model.pth",
+    "best_summary": {
+      "best_epoch": 8,
+      "best_stage": "frozen_only",
+      "best_val_acc": 0.5171673819742489,
+      "best_val_macro_f1": 0.4681565870094693,
+      "best_val_weighted_f1": 0.5051670733655736,
+      "best_val_loss": 1.5853469520807266
+    },
+    "val_metrics": {
+      "accuracy": 0.5172,
+      "macro_precision": 0.5579,
+      "macro_recall": 0.4707,
+      "macro_f1": 0.4682,
+      "weighted_f1": 0.5052,
+      "loss_nll": 1.6054
+    },
+    "test_metrics": {
+      "accuracy": 0.5,
+      "macro_precision": 0.492,
+      "macro_recall": 0.4716,
+      "macro_f1": 0.4429,
+      "macro_f1_present": 0.4593,
+      "weighted_f1": 0.4679,
+      "loss_nll": 1.6715
+    }
+  },
+  "exp03_partial_direct_hf_norm": {
+    "name": "exp03_partial_direct_hf_norm",
+    "description": "Direct partial fine-tuning (last 3 blocks + conv1x1) without frozen head warmup",
+    "seed": 42,
+    "norm_mode": "hf_mobilenet_v2",
+    "aug_mode": "baseline",
+    "use_class_weights": false,
+    "label_smoothing": 0.1,
+    "elapsed_sec": 186.57,
+    "checkpoint_path": "checkpoints/exp03_partial_direct_hf_norm/best_model.pth",
+    "best_summary": {
+      "best_epoch": 14,
+      "best_stage": "partial_direct",
+      "best_val_acc": 0.572961373390558,
+      "best_val_macro_f1": 0.5276044386104987,
+      "best_val_weighted_f1": 0.5655935198364267,
+      "best_val_loss": 1.3492683470249176
+    },
+    "val_metrics": {
+      "accuracy": 0.573,
+      "macro_precision": 0.5668,
+      "macro_recall": 0.5298,
+      "macro_f1": 0.5276,
+      "weighted_f1": 0.5656,
+      "loss_nll": 1.3488
+    },
+    "test_metrics": {
+      "accuracy": 0.5254,
+      "macro_precision": 0.5436,
+      "macro_recall": 0.5092,
+      "macro_f1": 0.4952,
+      "macro_f1_present": 0.5135,
+      "weighted_f1": 0.5166,
+      "loss_nll": 1.5208
+    }
+  },
+  "exp04_progressive_2phase_hf_norm": {
+    "name": "exp04_progressive_2phase_hf_norm",
+    "description": "2-phase progressive fine-tuning with matched HF [-1,1] normalization",
+    "seed": 42,
+    "norm_mode": "hf_mobilenet_v2",
+    "aug_mode": "baseline",
+    "use_class_weights": false,
+    "label_smoothing": 0.1,
+    "elapsed_sec": 235.79,
+    "checkpoint_path": "checkpoints/exp04_progressive_2phase_hf_norm/best_model.pth",
+    "best_summary": {
+      "best_epoch": 23,
+      "best_stage": "p2_last3",
+      "best_val_acc": 0.5708154506437768,
+      "best_val_macro_f1": 0.5308383291924481,
+      "best_val_weighted_f1": 0.5661120155811985,
+      "best_val_loss": 1.3316757753491402
+    },
+    "val_metrics": {
+      "accuracy": 0.5708,
+      "macro_precision": 0.5675,
+      "macro_recall": 0.5352,
+      "macro_f1": 0.5308,
+      "weighted_f1": 0.5661,
+      "loss_nll": 1.3736
+    },
+    "test_metrics": {
+      "accuracy": 0.5212,
+      "macro_precision": 0.5267,
+      "macro_recall": 0.5103,
+      "macro_f1": 0.4844,
+      "macro_f1_present": 0.5024,
+      "weighted_f1": 0.5019,
+      "loss_nll": 1.5663
+    }
+  },
+  "exp05_progressive_3stage_adamw": {
+    "name": "exp05_progressive_3stage_adamw",
+    "description": "3-stage progressive unfreezing (head -> last 4 blocks -> last 8 blocks) with differential AdamW LRs",
+    "seed": 42,
+    "norm_mode": "hf_mobilenet_v2",
+    "aug_mode": "baseline",
+    "use_class_weights": false,
+    "label_smoothing": 0.1,
+    "elapsed_sec": 644.78,
+    "checkpoint_path": "checkpoints/exp05_progressive_3stage_adamw/best_model.pth",
+    "best_summary": {
+      "best_epoch": 24,
+      "best_stage": "s3_last8",
+      "best_val_acc": 0.5815450643776824,
+      "best_val_macro_f1": 0.5404205999697338,
+      "best_val_weighted_f1": 0.5711858036548378,
+      "best_val_loss": 1.3590954840183258
+    },
+    "val_metrics": {
+      "accuracy": 0.5815,
+      "macro_precision": 0.5704,
+      "macro_recall": 0.5428,
+      "macro_f1": 0.5404,
+      "weighted_f1": 0.5712,
+      "loss_nll": 1.3534
+    },
+    "test_metrics": {
+      "accuracy": 0.5169,
+      "macro_precision": 0.51,
+      "macro_recall": 0.4851,
+      "macro_f1": 0.4616,
+      "macro_f1_present": 0.4787,
+      "weighted_f1": 0.4926,
+      "loss_nll": 1.4923
+    }
+  },
+  "exp06_progressive_3stage_sgd": {
+    "name": "exp06_progressive_3stage_sgd",
+    "description": "3-stage progressive unfreezing with SGD+Nesterov momentum optimizer",
+    "seed": 42,
+    "norm_mode": "hf_mobilenet_v2",
+    "aug_mode": "baseline",
+    "use_class_weights": false,
+    "label_smoothing": 0.1,
+    "elapsed_sec": 697.68,
+    "checkpoint_path": "checkpoints/exp06_progressive_3stage_sgd/best_model.pth",
+    "best_summary": {
+      "best_epoch": 26,
+      "best_stage": "s3_last8",
+      "best_val_acc": 0.4613733905579399,
+      "best_val_macro_f1": 0.3642409825150522,
+      "best_val_weighted_f1": 0.4249954860314012,
+      "best_val_loss": 1.8903103694319725
+    },
+    "val_metrics": {
+      "accuracy": 0.4614,
+      "macro_precision": 0.4291,
+      "macro_recall": 0.3849,
+      "macro_f1": 0.3642,
+      "weighted_f1": 0.425,
+      "loss_nll": 1.843
+    },
+    "test_metrics": {
+      "accuracy": 0.4068,
+      "macro_precision": 0.4008,
+      "macro_recall": 0.3897,
+      "macro_f1": 0.3472,
+      "macro_f1_present": 0.3601,
+      "weighted_f1": 0.3657,
+      "loss_nll": 1.9728
+    }
+  },
+  "exp07_progressive_3stage_low_lr": {
+    "name": "exp07_progressive_3stage_low_lr",
+    "description": "3-stage progressive unfreezing with conservative lower AdamW LRs",
+    "seed": 42,
+    "norm_mode": "hf_mobilenet_v2",
+    "aug_mode": "baseline",
+    "use_class_weights": false,
+    "label_smoothing": 0.1,
+    "elapsed_sec": 734.38,
+    "checkpoint_path": "checkpoints/exp07_progressive_3stage_low_lr/best_model.pth",
+    "best_summary": {
+      "best_epoch": 23,
+      "best_stage": "s3_last8",
+      "best_val_acc": 0.5236051502145923,
+      "best_val_macro_f1": 0.4677157578918444,
+      "best_val_weighted_f1": 0.508439621603082,
+      "best_val_loss": 1.5368957370519638
+    },
+    "val_metrics": {
+      "accuracy": 0.5236,
+      "macro_precision": 0.5074,
+      "macro_recall": 0.4746,
+      "macro_f1": 0.4677,
+      "weighted_f1": 0.5084,
+      "loss_nll": 1.5248
+    },
+    "test_metrics": {
+      "accuracy": 0.4958,
+      "macro_precision": 0.4598,
+      "macro_recall": 0.475,
+      "macro_f1": 0.4476,
+      "macro_f1_present": 0.4642,
+      "weighted_f1": 0.4677,
+      "loss_nll": 1.6083
+    }
+  },
+  "exp08_progressive_3stage_field_aug": {
+    "name": "exp08_progressive_3stage_field_aug",
+    "description": "3-stage progressive AdamW with field-realistic augmentations",
+    "seed": 42,
+    "norm_mode": "hf_mobilenet_v2",
+    "aug_mode": "field_robust",
+    "use_class_weights": false,
+    "label_smoothing": 0.1,
+    "elapsed_sec": 811.07,
+    "checkpoint_path": "checkpoints/exp08_progressive_3stage_field_aug/best_model.pth",
+    "best_summary": {
+      "best_epoch": 26,
+      "best_stage": "s3_last8",
+      "best_val_acc": 0.5772532188841202,
+      "best_val_macro_f1": 0.5287073682919998,
+      "best_val_weighted_f1": 0.570217091528585,
+      "best_val_loss": 1.4115706756711006
+    },
+    "val_metrics": {
+      "accuracy": 0.5773,
+      "macro_precision": 0.5753,
+      "macro_recall": 0.5287,
+      "macro_f1": 0.5287,
+      "weighted_f1": 0.5702,
+      "loss_nll": 1.3692
+    },
+    "test_metrics": {
+      "accuracy": 0.5636,
+      "macro_precision": 0.5525,
+      "macro_recall": 0.5433,
+      "macro_f1": 0.516,
+      "macro_f1_present": 0.5351,
+      "weighted_f1": 0.5416,
+      "loss_nll": 1.4385
+    }
+  },
+  "exp09_progressive_3stage_field_aug_weighted": {
+    "name": "exp09_progressive_3stage_field_aug_weighted",
+    "description": "3-stage progressive AdamW + field aug + sqrt inverse-frequency class weights",
+    "seed": 42,
+    "norm_mode": "hf_mobilenet_v2",
+    "aug_mode": "field_robust",
+    "use_class_weights": true,
+    "label_smoothing": 0.05,
+    "elapsed_sec": 710.94,
+    "checkpoint_path": "checkpoints/exp09_progressive_3stage_field_aug_weighted/best_model.pth",
+    "best_summary": {
+      "best_epoch": 23,
+      "best_stage": "s3_last8",
+      "best_val_acc": 0.5772532188841202,
+      "best_val_macro_f1": 0.5385431316794989,
+      "best_val_weighted_f1": 0.5705877901817382,
+      "best_val_loss": 1.3730525076389313
+    },
+    "val_metrics": {
+      "accuracy": 0.5773,
+      "macro_precision": 0.5692,
+      "macro_recall": 0.5552,
+      "macro_f1": 0.5385,
+      "weighted_f1": 0.5706,
+      "loss_nll": 1.3757
+    },
+    "test_metrics": {
+      "accuracy": 0.5254,
+      "macro_precision": 0.5541,
+      "macro_recall": 0.5074,
+      "macro_f1": 0.4918,
+      "macro_f1_present": 0.5101,
+      "weighted_f1": 0.5132,
+      "loss_nll": 1.4844
+    }
+  }
+}
